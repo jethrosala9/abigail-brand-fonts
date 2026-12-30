@@ -1,0 +1,24 @@
+@font-face {
+  font-family: "Avenir";
+  src: url("./Avenir.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Stepp Bold";
+  src: url("./STD_BOLD.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "The Youngest";
+  src: url("./The_Youngest.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
